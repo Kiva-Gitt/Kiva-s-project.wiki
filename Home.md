@@ -17,6 +17,12 @@
 |Text| Text| Text|
 |Text| Text| Text|
 
+**This is my learning of Markdown**
+
+***I AM HAPPY TO BE LEARNING***
+
+- i am learning well
+- My teacher is Jordan 
 
 
 Welcome to the Kiva-s-project wiki!
