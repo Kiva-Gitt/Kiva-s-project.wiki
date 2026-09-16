@@ -12,5 +12,12 @@
 | Task | Use it to provide instructional information, answering the question "How to do this?" |
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
+|Topics | Date Assigned | Date Published
+--- | ---| ---|
+|Text| Text| Text|
+|Text| Text| Text|
+
+
+
 Welcome to the Kiva-s-project wiki!
 
